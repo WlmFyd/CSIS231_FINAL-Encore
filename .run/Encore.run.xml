@@ -1,6 +1,6 @@
 <component name="ProjectRunConfigurationManager">
   <configuration default="false" name="Encore" type="Application" factoryName="Application">
-    <option name="MAIN_CLASS_NAME" value="com.example.midterm_cinema.Launcher" />
+    <option name="MAIN_CLASS_NAME" value="com.example.final_cinema.Launcher" />
     <module name="Final_Cinema" />
     <shortenClasspath name="ARGS_FILE" />
     <option name="VM_PARAMETERS" value="--enable-native-access=ALL-UNNAMED" />

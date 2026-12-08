@@ -1,6 +1,6 @@
 <component name="ProjectRunConfigurationManager">
   <configuration default="false" name="Cinema Server (Spring Boot API)" type="Application" factoryName="Application">
-    <option name="MAIN_CLASS_NAME" value="com.example.midterm_cinema.backend.CinemaServer" />
+    <option name="MAIN_CLASS_NAME" value="com.example.final_cinema.backend.CinemaServer" />
     <module name="Final_Cinema" />
     <shortenClasspath name="ARGS_FILE" />
     <option name="VM_PARAMETERS" value="--enable-native-access=ALL-UNNAMED" />
