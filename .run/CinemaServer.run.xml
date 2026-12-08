@@ -1,0 +1,10 @@
+<component name="ProjectRunConfigurationManager">
+  <configuration default="false" name="Cinema Server (Spring Boot API)" type="Application" factoryName="Application">
+    <option name="MAIN_CLASS_NAME" value="com.example.midterm_cinema.backend.CinemaServer" />
+    <module name="Midterm_Cinema" />
+    <option name="WORKING_DIRECTORY" value="$PROJECT_DIR$" />
+    <option name="VM_PARAMETERS" value="--enable-native-access=ALL-UNNAMED" />
+    <shortenClasspath name="ARGS_FILE" />
+    <method v="2"><option name="Make" enabled="true" /></method>
+  </configuration>
+</component>
