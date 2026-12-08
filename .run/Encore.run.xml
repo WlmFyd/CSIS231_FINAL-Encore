@@ -1,10 +1,10 @@
 <component name="ProjectRunConfigurationManager">
   <configuration default="false" name="Encore" type="Application" factoryName="Application">
     <option name="MAIN_CLASS_NAME" value="com.example.midterm_cinema.Launcher" />
-    <module name="Midterm_Cinema" />
-    <option name="WORKING_DIRECTORY" value="$PROJECT_DIR$" />
-    <option name="VM_PARAMETERS" value="--enable-native-access=ALL-UNNAMED" />
+    <module name="Final_Cinema" />
     <shortenClasspath name="ARGS_FILE" />
+    <option name="VM_PARAMETERS" value="--enable-native-access=ALL-UNNAMED" />
+    <option name="WORKING_DIRECTORY" value="$PROJECT_DIR$" />
     <method v="2">
       <option name="Make" enabled="true" />
     </method>
